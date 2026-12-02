@@ -1,14 +1,85 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="b8647eb8-3ebd-4760-9af0-1e2ec3ae006c" name="Changes" comment="" />
+    <list default="true" id="b8647eb8-3ebd-4760-9af0-1e2ec3ae006c" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/README" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000071267923" />
+      <entry key="S5" value="1.0011683724569296" />
+      <entry key="S10" value="1.0826790535285031" />
+      <entry key="S30" value="3.2279071339048397" />
+      <entry key="S60" value="7.117599544994167" />
+      <entry key="M2" value="13.025774582472394" />
+      <entry key="M5" value="30.557852122394394" />
+      <entry key="M10" value="54.197281227316" />
+      <entry key="M15" value="68.69354735158946" />
+      <entry key="M30" value="89.07005534637119" />
+      <entry key="H1" value="102.25483370261017" />
+      <entry key="H2" value="109.77623756798675" />
+      <entry key="H4" value="113.79608868823651" />
+      <entry key="D1" value="117.28618940015876" />
+      <entry key="W1" value="117.8976997691126" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="3.4529785314040003E-183" />
+      <entry key="S5" value="1.0358039223737789E-73" />
+      <entry key="S10" value="3.2183907817009717E-37" />
+      <entry key="S30" value="6.852982012217476E-13" />
+      <entry key="S60" value="8.278273982067449E-7" />
+      <entry key="M2" value="9.098502064662872E-4" />
+      <entry key="M5" value="0.060755830132155436" />
+      <entry key="M10" value="0.24648697761170982" />
+      <entry key="M15" value="0.39312378425884054" />
+      <entry key="M30" value="0.6269958407029836" />
+      <entry key="H1" value="0.7918306894172414" />
+      <entry key="H2" value="0.8898486890574376" />
+      <entry key="H4" value="0.9433179151576823" />
+      <entry key="D1" value="0.9903218177421391" />
+      <entry key="W1" value="0.998611633209816" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.6823484532566295E-7" />
+      <entry key="MS500" value="0.04849567839217849" />
+      <entry key="S2" value="0.469273212611426" />
+      <entry key="S5" value="0.7398958554507177" />
+      <entry key="S10" value="0.9374310783135157" />
+      <entry key="S30" value="3.1384524102219014" />
+      <entry key="S60" value="7.039907456770997" />
+      <entry key="M2" value="12.958438288137312" />
+      <entry key="M5" value="30.547042829936878" />
+      <entry key="M10" value="54.38023886293598" />
+      <entry key="M15" value="69.0336327718807" />
+      <entry key="M30" value="89.66328726849319" />
+      <entry key="H1" value="103.02749980797132" />
+      <entry key="H2" value="110.65586154717693" />
+      <entry key="H4" value="114.73412372479554" />
+      <entry key="D1" value="118.2756061641325" />
+      <entry key="W1" value="118.89618149516726" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 7,
@@ -22,15 +93,54 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "master",
     "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
     "to.speed.mode.migration.done": "true"
   }
 }]]></component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="caderninho_gastos" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.main" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
