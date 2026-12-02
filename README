@@ -1,0 +1,6 @@
+caderninho_gastos/
+├── .venv/
+├── .gitignore
+├── gastos.csv
+├── main.py
+└── README.md
